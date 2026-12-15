@@ -1,6 +1,21 @@
 # BioCampus workshop: What you need to know about QuPath for fluorescence and IHC images analysis
 
+<img width="1262" height="717" alt="image" src="https://github.com/user-attachments/assets/800f3d84-50eb-4b46-a167-3e4473be13fa" />
+
 ## Proposed by Montpellier Ressources Imagerie, 2026
+
+Program: 
+1. Project creation
+2. Navigation, Annotations, Measurements
+3. Stain Separation / Color Deconvolution
+4. Tissue segmentation and classification
+5. Cell Detection
+6. Cell Classification
+7. Multiplex Analysis
+
+Please find the workshop here: https://montpellierressourcesimagerie.github.io/qupath-bcm-workshop/
+
+The rest of this readme is about how to add content to the workshop.
 
 ### Architecture
 
