@@ -1,8 +1,8 @@
 # BioCampus workshop: What you need to know about QuPath for fluorescence and IHC images analysis
 
-<img width="1262" height="717" alt="image" src="https://github.com/user-attachments/assets/800f3d84-50eb-4b46-a167-3e4473be13fa" />
-
 ## Proposed by Montpellier Ressources Imagerie, 2026
+
+<img width="1262" height="717" alt="image" src="https://github.com/user-attachments/assets/800f3d84-50eb-4b46-a167-3e4473be13fa" />
 
 Program: 
 1. Project creation
